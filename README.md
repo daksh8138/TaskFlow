@@ -1,6 +1,6 @@
 # 🚀 TaskFlow: Real-Time Kanban Board
 
-**TaskFlow** is a collaborative project management tool built to streamline hackathon workflows. It features a real-time Kanban board with a modern, dark-mode interface.
+**TaskFlow** is a collaborative project management tool built to streamline hackathon workflows. It features a real--time Kanban board with a modern, dark-mode interface.
 
 ## 🛠️ Tech Stack
 * **Frontend:** React (Vite) + Tailwind CSS (Glassmorphism UI)
